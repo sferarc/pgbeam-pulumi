@@ -1,5 +1,12 @@
 # @pgbeam/pulumi
 
+## 0.6.3
+
+### Patch Changes
+
+- Updated dependencies [0596b36]
+  - pgbeam@0.10.3
+
 ## 0.6.2
 
 ### Patch Changes
